@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Tab</title>
+    <script src="newtab.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+            overflow: hidden;
+        }
+        
+        .container {
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            z-index: 10;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        .emoji {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            animation: bounce 1s infinite;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .safe-message {
+            margin-top: 2rem;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+        
+        /* Troll faces floating around */
+        .troll-face {
+            position: fixed;
+            font-size: 60px;
+            opacity: 0.15;
+            animation: float 6s ease-in-out infinite;
+            z-index: 1;
+            pointer-events: none;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-20px) rotate(10deg);
+            }
+        }
+        
+        .troll-1 { top: 5%; left: 5%; animation-delay: 0s; }
+        .troll-2 { top: 10%; right: 10%; animation-delay: 1s; }
+        .troll-3 { top: 60%; left: 8%; animation-delay: 2s; font-size: 80px; }
+        .troll-4 { bottom: 15%; right: 15%; animation-delay: 0.5s; }
+        .troll-5 { top: 30%; left: 15%; animation-delay: 3s; }
+        .troll-6 { top: 50%; right: 5%; animation-delay: 1.5s; font-size: 70px; }
+        .troll-7 { bottom: 10%; left: 20%; animation-delay: 2.5s; }
+        .troll-8 { top: 70%; right: 25%; animation-delay: 3.5s; font-size: 50px; }
+        .troll-9 { top: 20%; left: 50%; animation-delay: 4s; }
+        .troll-10 { bottom: 30%; left: 40%; animation-delay: 0.8s; }
+        
+        .credit {
+            position: fixed;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 0.9rem;
+            opacity: 0.6;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+    <!-- Troll faces everywhere -->
+    <div class="troll-face troll-1">😈</div>
+    <div class="troll-face troll-2">😈</div>
+    <div class="troll-face troll-3">😈</div>
+    <div class="troll-face troll-4">😈</div>
+    <div class="troll-face troll-5">😈</div>
+    <div class="troll-face troll-6">😈</div>
+    <div class="troll-face troll-7">😈</div>
+    <div class="troll-face troll-8">😈</div>
+    <div class="troll-face troll-9">😈</div>
+    <div class="troll-face troll-10">😈</div>
+    
+    <div class="container">
+        <div class="emoji">🎲😈</div>
+        <h1>You're Safe... For Now</h1>
+        <p>Every new tab is a gamble</p>
+        <p class="safe-message">1 in 5 chance of being rickrolled 😈</p>
+    </div>
+    
+    <div class="credit">
+        Made by Lavrik Game Studio
+    </div>
+</body>
+</html>
